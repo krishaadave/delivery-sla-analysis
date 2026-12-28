@@ -1,0 +1,120 @@
+{
+  "orders": 96470,
+  "late": 6534,
+  "late_pct": 6.7730900798175595,
+  "late_pct_ci": [
+    6.616236959510234,
+    6.93338567514135
+  ],
+  "very_late": 4664,
+  "very_late_pct": 4.834663625997719,
+  "national_promise_percentile": 91.54452161293666,
+  "national_median_actual_days": 10,
+  "national_median_promised_days": 24,
+  "national_p90_actual_days": 23,
+  "national_p95_actual_days": 29,
+  "share_of_late_orders_4plus_days": 71.38047138047138,
+  "review_by_bucket": {
+    "early": {
+      "orders": 88158,
+      "mean_score": 4.29,
+      "pct_1_2_star": 9.2
+    },
+    "on_day": {
+      "orders": 1280,
+      "mean_score": 4.04,
+      "pct_1_2_star": 12.3
+    },
+    "late_1_3": {
+      "orders": 1852,
+      "mean_score": 3.29,
+      "pct_1_2_star": 32.2
+    },
+    "late_4_7": {
+      "orders": 1748,
+      "mean_score": 2.11,
+      "pct_1_2_star": 67.6
+    },
+    "late_8_14": {
+      "orders": 1446,
+      "mean_score": 1.67,
+      "pct_1_2_star": 80.1
+    },
+    "late_15_plus": {
+      "orders": 1335,
+      "mean_score": 1.73,
+      "pct_1_2_star": 78.2
+    }
+  },
+  "review_chi2": 15086.673085540493,
+  "review_chi2_p": 0.0,
+  "review_low_share_ontime_pct": 9.2,
+  "review_low_share_late_pct": 62.4,
+  "review_mean_ontime": 4.29,
+  "review_mean_late": 2.27,
+  "repeat": {
+    "late_customers": 6369,
+    "late_repeat": 134,
+    "late_pct": 2.1,
+    "ontime_customers": 87236,
+    "ontime_repeat": 1962,
+    "ontime_pct": 2.25,
+    "diff_pp": -0.15,
+    "diff_ci_pp": [
+      -0.51,
+      0.22
+    ],
+    "chi2": 0.51,
+    "p": 0.4766
+  },
+  "worst_states_by_volume_of_late_orders": {
+    "SP": {
+      "orders": 40494,
+      "late": 1820,
+      "very_late": 1128,
+      "late_pct": 4.49
+    },
+    "RJ": {
+      "orders": 12350,
+      "late": 1495,
+      "very_late": 1198,
+      "late_pct": 12.11
+    },
+    "MG": {
+      "orders": 11354,
+      "late": 519,
+      "very_late": 339,
+      "late_pct": 4.57
+    },
+    "BA": {
+      "orders": 3256,
+      "late": 396,
+      "very_late": 303,
+      "late_pct": 12.16
+    },
+    "RS": {
+      "orders": 5344,
+      "late": 325,
+      "very_late": 242,
+      "late_pct": 6.08
+    },
+    "SC": {
+      "orders": 3546,
+      "late": 291,
+      "very_late": 200,
+      "late_pct": 8.21
+    },
+    "ES": {
+      "orders": 1995,
+      "late": 214,
+      "very_late": 158,
+      "late_pct": 10.73
+    },
+    "PR": {
+      "orders": 4923,
+      "late": 199,
+      "very_late": 123,
+      "late_pct": 4.04
+    }
+  }
+}
